@@ -31,8 +31,8 @@
     {
       "title": "AirLink",
       "description": "A Philippine domestic flight-booking application.",
-      "image": "",
-      "imageAlt": "",
+      "image": "images/airlink.png",
+      "imageAlt": "AirLink flight booking application screenshot",
       "technologies": ["Vue", "TypeScript", "CSS"],
       "link": "https://github.com/lemon7h3chick/airlink",
       "category": "Web apps"
@@ -40,8 +40,8 @@
     {
       "title": "Calculator",
       "description": "A browser calculator for basic computations.",
-      "image": "",
-      "imageAlt": "",
+      "image": "images/calculator.png",
+      "imageAlt": "Calculator project screenshot",
       "technologies": ["HTML", "CSS", "JavaScript"],
       "link": "https://github.com/lemon7h3chick/IT-110/tree/main/calculator",
       "category": "JavaScript"
@@ -49,8 +49,8 @@
     {
       "title": "Rock Paper Scissors",
       "description": "A five-round browser game against the computer.",
-      "image": "",
-      "imageAlt": "",
+      "image": "images/rock-paper-scissors.png",
+      "imageAlt": "Rock Paper Scissors game screenshot",
       "technologies": ["HTML", "CSS", "JavaScript"],
       "link": "https://github.com/lemon7h3chick/rock-paper-scissors",
       "category": "JavaScript"
