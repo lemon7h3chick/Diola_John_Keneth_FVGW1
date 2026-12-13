@@ -21,11 +21,9 @@ HTML5, CSS3, vanilla JavaScript, and JSON.
 
 Open the project through a local web server so `fetch()` can read the JSON file. For example, run `python3 -m http.server` in this folder, then visit `http://localhost:8000`.
 
-## GitHub Pages
+## GitHub
 
-Push the repository to GitHub, then select **Settings → Pages → Deploy from a branch → main → /(root)**.
+[Repository](https://github.com/lemon7h3chick/Diola_John_Keneth_FVGW1)
 
-- Repository: `https://github.com/lemon7h3chick/REPOSITORY-NAME`
-- Live site: `https://lemon7h3chick.github.io/REPOSITORY-NAME/`
+[Live site](https://lemon7h3chick.github.io/Diola_John_Keneth_FVGW1/)
 
-Replace `REPOSITORY-NAME` with the actual repository name after publishing. Capture desktop and mobile screenshots from the deployed site for submission.
