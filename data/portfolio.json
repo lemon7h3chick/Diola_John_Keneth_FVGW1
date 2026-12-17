@@ -5,7 +5,10 @@
     "intro": "I’m a curious IT student who enjoys learning how things work and turning new ideas into practical projects."
   },
   "socialLinks": [
-    { "label": "Facebook", "url": "https://www.facebook.com/johnkeneth.lamanilaodiola" },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/johnkeneth.lamanilaodiola"
+    },
     { "label": "GitHub", "url": "https://github.com/lemon7h3chick" },
     { "label": "Email", "url": "mailto:lemon7h3chick@gmail.com" }
   ],
@@ -15,8 +18,17 @@
       "title": "Information Technology Student",
       "institution": "Caraga State University",
       "url": "https://www.carsu.edu.ph/",
+
       "description": "Learning web pages, virtual networking, terminal and GUI systems, system integration using RMI, surface-level database design, and software prototyping.",
-      "topics": ["HTML", "CSS", "Cisco Packet Tracer", "C", "Java", "PostgreSQL", "Figma"]
+      "topics": [
+        "HTML",
+        "CSS",
+        "Cisco Packet Tracer",
+        "C",
+        "Java",
+        "PostgreSQL",
+        "Figma"
+      ]
     },
     {
       "period": "2022–2024",
@@ -58,8 +70,17 @@
   ],
   "skills": [
     { "category": "Web foundations", "items": ["HTML", "CSS", "JavaScript"] },
-    { "category": "Application development", "items": ["Vue", "TypeScript", "C"] },
-    { "category": "Tools and systems", "items": ["GitHub", "Figma", "Cisco Packet Tracer"] }
+    {
+      "category": "Application development",
+      "items": ["Vue", "TypeScript", "C"]
+    },
+    {
+      "category": "Tools and systems",
+      "items": ["GitHub", "Figma", "Cisco Packet Tracer"]
+    }
   ],
-  "footer": { "identity": "John Keneth Diola", "copyright": "© 2026 John Keneth Diola" }
+  "footer": {
+    "identity": "John Keneth Diola",
+    "copyright": "© 2026 John Keneth Diola"
+  }
 }
